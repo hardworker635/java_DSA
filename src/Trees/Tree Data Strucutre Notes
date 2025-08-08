@@ -1,0 +1,41 @@
+There are two types of data structures:
+1) Linear
+2) Non-linear
+
+Under Linear:
+1) Linkedlists
+2) arrays
+3) stacks
+4) Queue
+5) ArrayList
+
+Non-Linear
+1) Hierarchical - Trees
+2) Graphs
+
+Traversal through non-linear data structures is not as simple as linear data structures
+1) Graphs -  Dfs, Bfs traversals
+2) Trees - Inorder, Preorder, Postorder and Level order traversals
+
+Applications of Trees:
+1) File structure
+2) Management tree in schools, colleges and companies based on role and superiority
+3) Decision Tree in Machine Learning
+
+Components of Tree Data structure:
+1) Root node
+2) Branches (edges)
+3) Leaf Nodes
+
+Binary Tree - Type of Tree - number of child nodes (0 <= nodes <= 2)
+
+Other components of binary tree
+1) parent node
+2) left child node
+3) right child node
+4) sibling nodes - nodes on the same level of the tree
+5) left subtree (used in recursive leap of faith)
+6) right subtree (used in recursive leap of faith)
+7) ancestors - all parent nodes (parent to parent to parent - till root)
+8) level (can start from 0 or 1)
+
